@@ -1,0 +1,5 @@
+APP_TITLE = "Inventory System"
+WINDOW_WIDTH = 1024
+WINDOW_HEIGHT = 720
+BG_COLOR = "#99ff99"
+DATABASE_NAME = "inventory.db"
